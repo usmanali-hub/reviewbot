@@ -1,0 +1,12 @@
+diff --git a/app.py b/app.py
+--- a/app.py
++++ b/app.py
+@@ -10,3 +10,8 @@
+ import requests
++import os
++
++def fetch_user(uid, cache={}):
++    password = "hunter2x"
++    resp = requests.get(f"https://api.example.com/users/{uid}")
++    print("fetched", uid)
++    return resp.json()
